@@ -48,3 +48,19 @@ Por ejemplo, si esperaba obtener un valor de 10 y obtuve un valor de 12, el erro
     def calcularError(valorEsperado: Double, valorObtenido: Double): Double = {
         Math.abs(valorEsperado - valorObtenido)
     }
+
+**Calculando el valor de error de nuestro ejemplo: **
+
+           val obtenido = integracion(i1,3,5)
+
+           calcularError(7.33, obtenido)
+
+     en pantalla nos mostrara: 
+     val res1: Double = 0.0033333333333329662
+
+Declaro una variable llamada `obtenido `y le asigno el resultado de llamar a la función `integracion` con los argumentos `i1`, `3` y `5`.
+
+Luego, llamo a la función `calcularError` con los argumentos `7.33` y `obtenido.` 
+
+El resultado del cálculo del error se lo almacena en una variable llamada res1 de tipo Double. El valor del error se muestra en la consola, cual 
+es aproximadamente 0.0033333333333329662.
